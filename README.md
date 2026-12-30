@@ -5,11 +5,11 @@ ___
 <div align="center">
   <picture>
     <source
-      srcset="https://github-stats-extended.vercel.app/api?username=axtaylor&locale=en&show_icons=true&rank_icon=github&show=contributions%2Cprs_merged&theme=github_dark&border_radius=6&border_color=343a40"
+      srcset="https://github-stats-extended.vercel.app/api?username=axtaylor&locale=en&show_icons=true&rank_icon=github&show=contributions%2Cprs_merged&theme=github_dark&border_radius=6&border_color=343a40&v=2"
       media="(prefers-color-scheme: dark)"
     />
     <img
-      src="https://github-stats-extended.vercel.app/api?username=axtaylor&locale=en&show_icons=true&rank_icon=github&show=contributions%2Cprs_merged&theme=swift&border_radius=4"
+      src="https://github-stats-extended.vercel.app/api?username=axtaylor&locale=en&show_icons=true&rank_icon=github&show=contributions%2Cprs_merged&theme=swift&border_radius=4&v=2"
       height="190"
       alt="GitHub stats"
     />
